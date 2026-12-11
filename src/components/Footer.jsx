@@ -7,9 +7,9 @@ export default function Footer({ project = false }) {
         <p>
           topo.audio
           <br />
-          Version 0.3 · Research in Progress
+          Version 2.0 · Research in Progress
           <br />
-          Last updated: August 2026
+          Last updated: December 2026
         </p>
 
         <p>

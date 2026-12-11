@@ -32,7 +32,7 @@ export default function ProjectPage() {
               <PageContainer>
                 <SectionGrid>
                   <FadeIn className="project-heading">
-                    <p className="project-eyebrow">{index === 0 ? "PROJECT 01" : section.number}</p>
+                    <p className="project-eyebrow">{index === 0 ? "PROJECT 01" : section.number.replace("PROJECT ", "")}</p>
                     <div id={`${section.id}-title`}>
                       <SectionTitle as={index === 0 ? "h1" : "h2"}>
                         {index === 0 ? "01 / Topologies of Harmonic Experience" : section.title}
